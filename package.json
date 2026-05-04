@@ -1,0 +1,36 @@
+{
+  "name": "project-assessment-webcargo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "firefox": "set NODE_ENV=dev&& set BROWSER=firefox&& cucumber-js --retry 4 --parallel=3",
+    "webkit": "set NODE_ENV=dev&& set BROWSER=webkit&& cucumber-js --retry 4 --parallel=3",
+    "dev": "set NODE_ENV=dev&& cucumber-js --retry 4 --parallel=3",
+    "prod": "set NODE_ENV=prod&& cucumber-js --retry 4 --parallel=3",
+    "only": "set NODE_ENV=dev&& cucumber-js --tags @only",
+    "smoke": "set NODE_ENV=dev&& cucumber-js --retry 4 --parallel=3 --tags @smoke",
+    "allure": "allure open reports/report.html",
+    "format": "prettier --write ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "@cucumber/messages": "^27.0.2",
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.10.10",
+    "allure-commandline": "^2.32.0",
+    "allure-cucumberjs": "^2.15.1",
+    "prettier": "^3.4.2"
+  },
+  "dependencies": {
+    "@cucumber/playwright": "^3.1.0",
+    "@cucumber/pretty-formatter": "^1.0.1",
+    "dotenv": "^16.4.7",
+    "fs-extra": "^11.3.0",
+    "ts-node": "^10.9.2"
+  }
+}
